@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">Silkway Med — восстановленный знак</title>
+  <desc id="desc">Векторная отрисовка по сохранившейся оригинальной иконке 32×32: зелёный скруглённый квадрат, белый изогнутый путь и золотистая конечная точка.</desc>
+  <defs>
+    <radialGradient id="background" gradientUnits="userSpaceOnUse" cx="24.92728" cy="7.08190" r="35.49013" color-interpolation="sRGB"><stop offset="0" stop-color="#17a295"/><stop offset="0.1" stop-color="#159a8d"/><stop offset="0.25" stop-color="#138e83"/><stop offset="0.4" stop-color="#118278"/><stop offset="0.55" stop-color="#0f766e"/><stop offset="0.7" stop-color="#0d6b64"/><stop offset="0.85" stop-color="#0b605a"/><stop offset="1" stop-color="#0a5652"/></radialGradient>
+    <clipPath id="bounds"><rect width="32" height="32" rx="7.11164"/></clipPath>
+    <filter id="gold-glow" x="-150%" y="-150%" width="400%" height="400%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.08223"/></filter>
+    <filter id="point-light" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation=".32"/></filter>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="32" height="32" fill="url(#background)"/>
+    <circle cx="24.49506" cy="9.52932" r="2.90620" fill="#FBBF24" opacity="0.22726" filter="url(#gold-glow)"/>
+    <path d="M7.03234 23.01088 C9.63074 13.43600 14.68285 8.97615 23.49134 9.41990" fill="none" stroke="#FFFFFF" stroke-width="2.26352" stroke-linecap="round"/>
+    <circle cx="7.03234" cy="23.01088" r="2.64165" fill="#FFFFFF" opacity="0.91488"/>
+    <circle cx="24.49506" cy="9.52932" r="2.90620" fill="#FBBF24"/>
+    <circle cx="22.92380" cy="7.68844" r="0.44213" fill="#FFFFFF" opacity="0.20704" filter="url(#point-light)"/>
+  </g>
+</svg>

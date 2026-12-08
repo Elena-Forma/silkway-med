@@ -1,0 +1,79 @@
+[
+  {
+    "pair": "Основной текст / тёплый фон",
+    "foreground": "#153E36",
+    "background": "#FAF7F0",
+    "ratio": 11.06,
+    "AA_normal_text": true
+  },
+  {
+    "pair": "Вторичный текст / тёплый фон",
+    "foreground": "#566C65",
+    "background": "#FAF7F0",
+    "ratio": 5.26,
+    "AA_normal_text": true
+  },
+  {
+    "pair": "Вторичный текст / белый",
+    "foreground": "#566C65",
+    "background": "#FFFFFF",
+    "ratio": 5.63,
+    "AA_normal_text": true
+  },
+  {
+    "pair": "Белый / основная кнопка",
+    "foreground": "#FFFFFF",
+    "background": "#0F766E",
+    "ratio": 5.47,
+    "AA_normal_text": true
+  },
+  {
+    "pair": "Зелёная ссылка / белый",
+    "foreground": "#0F766E",
+    "background": "#FFFFFF",
+    "ratio": 5.47,
+    "AA_normal_text": true
+  },
+  {
+    "pair": "Текст / песочная кнопка",
+    "foreground": "#083F3A",
+    "background": "#E8DCC7",
+    "ratio": 8.69,
+    "AA_normal_text": true
+  },
+  {
+    "pair": "Текст / золотой акцент",
+    "foreground": "#083F3A",
+    "background": "#FBBF24",
+    "ratio": 7.06,
+    "AA_normal_text": true
+  },
+  {
+    "pair": "Успех",
+    "foreground": "#236746",
+    "background": "#E6F2E9",
+    "ratio": 5.88,
+    "AA_normal_text": true
+  },
+  {
+    "pair": "Предупреждение",
+    "foreground": "#805D19",
+    "background": "#FFF2CE",
+    "ratio": 5.39,
+    "AA_normal_text": true
+  },
+  {
+    "pair": "Ошибка",
+    "foreground": "#A73F36",
+    "background": "#FBEAE6",
+    "ratio": 5.29,
+    "AA_normal_text": true
+  },
+  {
+    "pair": "Информация",
+    "foreground": "#315F76",
+    "background": "#E7F0F4",
+    "ratio": 6.0,
+    "AA_normal_text": true
+  }
+]

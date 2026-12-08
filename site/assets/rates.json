@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-08",
+  "rates": {
+    "RUB": 1.0,
+    "USD": 83.2502,
+    "CNY": 12.433
+  },
+  "source": "Банк России",
+  "source_url": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=08/12/2026",
+  "fetched_at": "2026-12-08T10:35:21.872701+00:00",
+  "stale": false
+}
